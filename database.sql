@@ -135,18 +135,7 @@ CREATE TABLE `order_audit_logs` (
 -- 4. DAILY DEALS & ABOUT PAGE
 -- -----------------------------------------------------------------------------
 
-CREATE TABLE `daily_deals` (
-    `deal_id` BIGINT AUTO_INCREMENT,
-    `title` VARCHAR(150) NOT NULL,
-    `description` TEXT NOT NULL,
-    `discount_percentage` DECIMAL(5, 2) DEFAULT NULL,
-    `event_date` DATE NOT NULL,
-    `is_active` BOOLEAN NOT NULL DEFAULT TRUE,
-    `created_by` BIGINT NOT NULL,
-    PRIMARY KEY (`deal_id`),
-    CONSTRAINT `fk_deals_user` FOREIGN KEY (`created_by`) 
-        REFERENCES `users` (`user_id`) ON DELETE RESTRICT ON UPDATE CASCADE
-) ENGINE=InnoDB;
+
 
 CREATE TABLE `about_content` (
     `content_id` INT AUTO_INCREMENT,
