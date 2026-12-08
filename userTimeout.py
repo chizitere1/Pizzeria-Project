@@ -4,10 +4,10 @@ from datetime import datetime, timedelta
 app = Flask(__name__)
 
 # Store checkout start times
-checkout_sessions = {}
+checkout_sessions = {} 
 
 # Start checkout
-@app.route('/start_checkout', methods=['POST'])
+@app.route('/start_checkout', methods=['POST'])     
 def start_checkout():
 
     username = request.json.get('username')
