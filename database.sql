@@ -1,4 +1,4 @@
-```sql
+```sql  
 -- =============================================================================
 -- Target Engine: MySQL 8.0+ / MariaDB 10.5+
 -- Changes: Ingredients/Inventory removed. Simplified Menu & Current Orders tables.
@@ -170,4 +170,4 @@ INSERT INTO `roles` (`role_id`, `role_name`) VALUES
 (3, 'Manager'),
 (4, 'Admin');
 
-```
+```  
